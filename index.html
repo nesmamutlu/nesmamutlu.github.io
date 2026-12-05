@@ -40,14 +40,11 @@
       color: var(--text);
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
-      -webkit-user-select: none;
-      user-select: none;
     }
 
     img {
       -webkit-user-drag: none;
       user-drag: none;
-      pointer-events: none;
     }
 
     a {
@@ -92,7 +89,6 @@
       margin: 0 auto 18px;
 
       border-radius: 50%;
-
       border: 4px solid rgba(255,255,255,0.94);
 
       box-shadow:
@@ -106,7 +102,6 @@
       line-height: 1.1;
 
       font-weight: normal;
-
       letter-spacing: -0.025em;
     }
 
@@ -132,7 +127,6 @@
       font-weight: 500;
 
       letter-spacing: 0.14em;
-
       text-transform: uppercase;
 
       color: #c6d1de;
@@ -148,7 +142,7 @@
       color: #8196ad;
     }
 
-    /* NAV */
+    /* NAVIGATION */
 
     nav {
       max-width: 1080px;
@@ -209,7 +203,7 @@
       margin-bottom: 72px;
     }
 
-    /* LINKS */
+    /* PROFILE LINKS */
 
     .profile-links {
       display: flex;
@@ -254,7 +248,7 @@
       line-height: 1.65;
     }
 
-    /* SECTION HEADINGS */
+    /* HEADINGS */
 
     .section-label {
       margin-bottom: 7px;
@@ -303,7 +297,6 @@
 
     .publication {
       padding: 21px 0;
-
       border-bottom: 1px solid var(--border);
     }
 
@@ -342,7 +335,6 @@
       font-size: 0.75rem;
 
       letter-spacing: 0.04em;
-
       text-transform: uppercase;
     }
 
@@ -353,7 +345,6 @@
       color: #59616a;
 
       font-size: 1.12rem;
-
       font-weight: normal;
     }
 
@@ -361,7 +352,6 @@
 
     .talk {
       padding: 19px 0;
-
       border-bottom: 1px solid var(--border);
     }
 
@@ -388,7 +378,6 @@
 
     .experience-row {
       display: grid;
-
       grid-template-columns: 145px 1fr;
 
       gap: 25px;
@@ -404,7 +393,6 @@
       font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.78rem;
-
       color: var(--muted);
     }
 
@@ -412,7 +400,6 @@
       margin: 3px 0;
 
       font-size: 0.94rem;
-
       color: #484c51;
     }
 
@@ -424,7 +411,6 @@
 
     .award-row {
       display: grid;
-
       grid-template-columns: 145px 1fr;
 
       gap: 25px;
@@ -440,7 +426,6 @@
       font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.78rem;
-
       color: var(--muted);
     }
 
@@ -478,14 +463,6 @@
       font-size: 0.74rem;
 
       color: #7b7f84;
-    }
-
-    /* PRINT */
-
-    @media print {
-      body {
-        display: none !important;
-      }
     }
 
     /* MOBILE */
@@ -526,7 +503,9 @@
 
       nav a {
         min-width: auto;
+
         padding: 14px 12px;
+
         font-size: 0.85rem;
       }
 
@@ -570,25 +549,11 @@
 
     <div class="fields">
 
-      <span>
-        Geometric Deep Learning
-      </span>
-
-      <span class="dot">
-        ·
-      </span>
-
-      <span>
-        Machine-Learned Interatomic Potentials
-      </span>
-
-      <span class="dot">
-        ·
-      </span>
-
-      <span>
-        Atomistic Simulation
-      </span>
+      <span>Geometric Deep Learning</span>
+      <span class="dot">·</span>
+      <span>Machine-Learned Interatomic Potentials</span>
+      <span class="dot">·</span>
+      <span>Atomistic Simulation</span>
 
     </div>
 
@@ -675,23 +640,18 @@
   <div class="intro">
 
     <p class="lead">
-
       I am a PhD candidate in computational chemistry at
       <strong>Gebze Technical University</strong>,
       developing and evaluating machine-learned interatomic
       potentials for atomistic modelling.
-
     </p>
 
-
     <p>
-
       My research focuses on geometric deep learning and
       E(3)-equivariant neural networks, with particular interests
       in data efficiency, transferability, uncertainty-aware
       learning, and reliable molecular simulation across diverse
       chemical space.
-
     </p>
 
   </div>
@@ -749,23 +709,19 @@
   <article class="publication">
 
     <div class="publication-title">
-
       <strong>
         G-NequIP: Data-Efficient Generalization of Equivariant
         Neural Network Potentials across Diverse Organic
         Chemical Space
       </strong>
-
     </div>
 
     <div class="authors">
-
       <strong>E. Mutlu</strong>,
       A. Sirin,
       I. Erol,
       O. Tayfuroglu,
       A. Kocak
-
     </div>
 
     <div class="journal">
@@ -786,28 +742,22 @@
   <article class="publication">
 
     <div class="publication-title">
-
       <strong>
         Data-Efficient Equivariant NNPs Enable DFT-Accurate
         Simulations and Implicit Solvation Free Energies
       </strong>
-
     </div>
 
     <div class="authors">
-
       <strong>E. Mutlu</strong>,
       S. Kankinou,
       O. Tayfuroglu,
       A. Kocak
-
     </div>
 
     <div class="journal">
-
       The Journal of Physical Chemistry B,
       2025, 129, 49, 12630–12641
-
     </div>
 
     <a
@@ -829,20 +779,16 @@
   <article class="publication">
 
     <div class="publication-title">
-
       Electrochromic molecular imprinted polymer sensor
       for detection of selective acetamiprid
-
     </div>
 
     <div class="authors">
-
       <strong>E. Mutlu</strong>,
       A. Senocak,
       E. Demirbas,
       A. Koca,
       D. Akyuz
-
     </div>
 
     <div class="journal">
@@ -863,21 +809,17 @@
   <article class="publication">
 
     <div class="publication-title">
-
       Selective and sensitive molecularly imprinted
       polymer-based electrochemical sensor for detection
       of deltamethrin
-
     </div>
 
     <div class="authors">
-
       <strong>E. Mutlu</strong>,
       A. Senocak,
       E. Demirbas,
       A. Koca,
       D. Akyuz
-
     </div>
 
     <div class="journal">
@@ -1176,67 +1118,6 @@
 </footer>
 
 </main>
-
-
-<script>
-
-  /*
-    Public web content cannot be made impossible to copy.
-    These controls only discourage casual copying.
-  */
-
-  document.addEventListener(
-    "contextmenu",
-    function(event) {
-      event.preventDefault();
-    }
-  );
-
-  document.addEventListener(
-    "dragstart",
-    function(event) {
-      event.preventDefault();
-    }
-  );
-
-  document.addEventListener(
-    "copy",
-    function(event) {
-      event.preventDefault();
-    }
-  );
-
-  document.addEventListener(
-    "cut",
-    function(event) {
-      event.preventDefault();
-    }
-  );
-
-  document.addEventListener(
-    "keydown",
-    function(event) {
-
-      const key =
-        event.key.toLowerCase();
-
-      if (
-        (event.ctrlKey || event.metaKey) &&
-        (
-          key === "c" ||
-          key === "x" ||
-          key === "s" ||
-          key === "p" ||
-          key === "u"
-        )
-      ) {
-        event.preventDefault();
-      }
-
-    }
-  );
-
-</script>
 
 </body>
 </html>
