@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,18 @@
   <title>Esma Mutlu | Scientific Machine Learning</title>
 
   <meta name="description"
-        content="Esma Mutlu is a PhD researcher working on scientific machine learning, geometric deep learning, equivariant neural networks, and machine-learned interatomic potentials.">
+        content="Esma Mutlu is a PhD researcher in scientific machine learning, geometric deep learning, atomistic modelling, and computational chemistry.">
 
   <style>
 
     :root {
-      --navy: #213149;
-      --navy-dark: #19263a;
-      --blue: #40698f;
-      --text: #262626;
-      --muted: #666;
-      --light: #f5f6f7;
-      --border: #e1e3e6;
+      --navy: #203149;
+      --navy-dark: #19283d;
+      --blue: #3f6387;
+      --text: #252525;
+      --muted: #666b73;
+      --border: #e1e4e8;
+      --soft: #f7f8f9;
       --white: #ffffff;
     }
 
@@ -32,14 +33,15 @@
 
     body {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--text);
       background: var(--white);
+      color: var(--text);
+
+      font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
     }
 
     a {
-      color: #305f86;
+      color: #315f87;
       text-decoration: none;
     }
 
@@ -47,23 +49,25 @@
       text-decoration: underline;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        HEADER
-       ====================================================== */
+       ===================================================== */
 
     header {
       background:
         linear-gradient(
-          135deg,
+          145deg,
           var(--navy-dark) 0%,
-          var(--navy) 100%
+          var(--navy) 72%,
+          #263b57 100%
         );
 
       color: white;
 
-      padding: 58px 20px 0 20px;
-
       text-align: center;
+
+      padding: 48px 20px 0;
     }
 
     .header-inner {
@@ -71,39 +75,93 @@
       margin: 0 auto;
     }
 
+
+    /* =====================================================
+       PROFILE PHOTO
+       ===================================================== */
+
+    .profile-photo {
+      width: 136px;
+      height: 136px;
+
+      object-fit: cover;
+
+      /*
+       Controls which part of the original photo
+       stays visible inside the circle.
+       */
+      object-position: 53% 34%;
+
+      border-radius: 50%;
+
+      border: 4px solid rgba(255,255,255,0.92);
+
+      display: block;
+
+      margin: 0 auto 18px;
+
+      box-shadow:
+        0 6px 22px rgba(0,0,0,0.16);
+    }
+
+
+    /* =====================================================
+       IDENTITY
+       ===================================================== */
+
     .name {
       margin: 0;
 
-      font-size: 3rem;
+      font-size: 3.15rem;
+      line-height: 1.1;
+
       font-weight: normal;
-      letter-spacing: -0.02em;
+
+      letter-spacing: -0.025em;
     }
 
     .title {
-      margin-top: 7px;
-      margin-bottom: 38px;
+      margin-top: 8px;
 
-      font-size: 1.05rem;
+      font-size: 1.08rem;
+
       font-style: italic;
-      font-weight: normal;
 
-      color: #d9e0ea;
+      color: #e4e9ef;
     }
 
-    .subtitle {
-      margin-bottom: 38px;
+    .fields {
+      margin: 22px 0 36px;
 
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.78rem;
-      letter-spacing: 0.13em;
+
+      font-size: 0.76rem;
+
+      font-weight: 500;
+
+      letter-spacing: 0.14em;
+
       text-transform: uppercase;
 
-      color: #aebdd0;
+      color: #c6d1de;
     }
 
-    /* ======================================================
+    .fields span {
+      white-space: nowrap;
+    }
+
+    .fields .dot {
+      display: inline-block;
+
+      margin: 0 10px;
+
+      color: #8196ad;
+    }
+
+
+    /* =====================================================
        NAVIGATION
-       ====================================================== */
+       ===================================================== */
 
     nav {
       max-width: 1050px;
@@ -112,12 +170,14 @@
 
     nav ul {
       list-style: none;
-      margin: 0;
-      padding: 0;
 
       display: flex;
       justify-content: center;
+
       flex-wrap: wrap;
+
+      margin: 0;
+      padding: 0;
     }
 
     nav li {
@@ -129,7 +189,7 @@
 
       min-width: 145px;
 
-      padding: 17px 23px;
+      padding: 17px 22px;
 
       color: white;
 
@@ -141,176 +201,171 @@
     }
 
     nav a:hover {
-      background: rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.07);
       text-decoration: none;
     }
 
-    nav a.active {
+    nav a.home {
       background: white;
       color: var(--navy);
     }
 
-    /* ======================================================
+
+    /* =====================================================
        MAIN
-       ====================================================== */
+       ===================================================== */
 
     main {
-      max-width: 1050px;
+      max-width: 1000px;
+
       margin: 0 auto;
 
-      padding: 58px 38px 85px 38px;
+      padding: 54px 42px 90px;
     }
 
     section {
       scroll-margin-top: 30px;
-      margin-bottom: 85px;
+
+      margin-bottom: 76px;
     }
 
-    /* ======================================================
-       CONTACT / SOCIAL LINKS
-       ====================================================== */
 
-    .links {
+    /* =====================================================
+       TOP LINKS
+       ===================================================== */
+
+    .profile-links {
       display: flex;
       justify-content: center;
+
       flex-wrap: wrap;
 
-      gap: 13px;
+      gap: 27px;
 
-      margin-bottom: 52px;
-    }
-
-    .link-button {
-      display: inline-flex;
-
-      align-items: center;
-      justify-content: center;
-
-      padding: 10px 19px;
-
-      border: 1px solid #cdd4dc;
-      border-radius: 30px;
-
-      background: white;
+      margin-bottom: 50px;
 
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.82rem;
 
-      color: var(--navy);
-
-      transition:
-        transform 0.15s ease,
-        border-color 0.15s ease,
-        background 0.15s ease;
+      font-size: 0.88rem;
     }
 
-    .link-button:hover {
-      background: #f4f6f8;
-      border-color: #9eacbc;
+    .profile-links a {
+      color: var(--navy);
 
-      transform: translateY(-1px);
+      padding-bottom: 2px;
+
+      border-bottom: 1px solid #bac4cf;
+    }
+
+    .profile-links a:hover {
+      border-bottom-color: var(--navy);
 
       text-decoration: none;
     }
 
-    /* ======================================================
-       INTRO
-       ====================================================== */
+
+    /* =====================================================
+       INTRODUCTION
+       ===================================================== */
 
     .intro {
-      max-width: 900px;
+      max-width: 875px;
       margin: 0 auto;
     }
 
     .intro p {
-      font-size: 1.12rem;
-      margin-bottom: 19px;
+      margin: 0 0 20px;
+
+      font-size: 1.08rem;
     }
 
-    .intro-lead {
-      font-size: 1.27rem !important;
+    .intro .lead {
+      font-size: 1.22rem;
+
       line-height: 1.65;
     }
 
-    /* ======================================================
-       SECTION TYPOGRAPHY
-       ====================================================== */
+
+    /* =====================================================
+       SECTION HEADINGS
+       ===================================================== */
 
     .section-label {
-      margin-bottom: 8px;
+      margin-bottom: 7px;
 
       font-family: Arial, Helvetica, sans-serif;
 
-      font-size: 0.72rem;
-      font-weight: bold;
+      font-size: 0.7rem;
 
-      letter-spacing: 0.13em;
+      font-weight: 600;
+
+      letter-spacing: 0.15em;
+
       text-transform: uppercase;
 
       color: var(--blue);
     }
 
     h2 {
-      margin-top: 0;
-      margin-bottom: 26px;
+      margin: 0 0 25px;
 
       color: var(--navy);
 
-      font-size: 2rem;
+      font-size: 1.95rem;
+
       font-weight: normal;
     }
 
     h3 {
-      margin-top: 0;
-      margin-bottom: 8px;
+      margin: 0 0 4px;
 
       color: var(--navy);
 
-      font-size: 1.14rem;
-    }
-
-    p {
-      margin-top: 0;
-    }
-
-    /* ======================================================
-       RESEARCH
-       ====================================================== */
-
-    .research-intro {
-      max-width: 850px;
-      margin-bottom: 30px;
       font-size: 1.06rem;
+
+      line-height: 1.5;
     }
 
-    .research-grid {
+
+    /* =====================================================
+       RESEARCH
+       ===================================================== */
+
+    .research-list {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
 
-      gap: 18px;
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      column-gap: 60px;
+      row-gap: 25px;
+
+      margin-top: 30px;
     }
 
-    .research-card {
-      padding: 25px 26px;
+    .research-item {
+      padding-bottom: 18px;
 
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--navy);
-
-      background: #fff;
+      border-bottom: 1px solid var(--border);
     }
 
-    .research-card p {
-      margin-bottom: 0;
-      font-size: 0.97rem;
-      color: #444;
+    .research-item p {
+      margin: 5px 0 0;
+
+      color: var(--muted);
+
+      font-size: 0.93rem;
+
+      line-height: 1.55;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        PUBLICATIONS
-       ====================================================== */
+       ===================================================== */
 
     .publication {
-      padding: 23px 0;
+      padding: 21px 0;
 
       border-bottom: 1px solid var(--border);
     }
@@ -319,64 +374,86 @@
       padding-top: 0;
     }
 
-    .pub-title {
-      font-size: 1.08rem;
+    .publication-title {
       color: var(--navy);
+
+      font-size: 1.05rem;
+
+      line-height: 1.55;
+
       margin-bottom: 5px;
     }
 
-    .pub-authors {
-      font-size: 0.94rem;
-      color: #444;
-      margin-bottom: 3px;
-    }
+    .authors {
+      margin-bottom: 2px;
 
-    .pub-journal {
+      color: #42464b;
+
       font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 6px;
     }
 
-    .pub-link {
+    .journal {
+      margin-bottom: 5px;
+
+      color: var(--muted);
+
+      font-size: 0.9rem;
+    }
+
+    .publication-link {
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.77rem;
+
+      font-size: 0.75rem;
+
+      letter-spacing: 0.04em;
 
       text-transform: uppercase;
-      letter-spacing: 0.06em;
     }
 
-    /* ======================================================
-       TALKS
-       ====================================================== */
 
-    .talk {
-      padding: 20px 0;
+    /* =====================================================
+       COMMUNICATING
+       ===================================================== */
+
+    .presentation {
+      padding: 18px 0;
+
       border-bottom: 1px solid var(--border);
     }
 
-    .talk-year {
+    .presentation-year {
+      margin-bottom: 5px;
+
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.75rem;
-      font-weight: bold;
+
+      font-size: 0.72rem;
+
+      font-weight: 600;
+
       color: var(--blue);
     }
 
-    .talk p {
-      margin-bottom: 0;
-      color: #555;
+    .presentation p {
+      margin: 4px 0 0;
+
+      color: var(--muted);
+
+      font-size: 0.93rem;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        EXPERIENCE
-       ====================================================== */
+       ===================================================== */
 
-    .experience {
+    .experience-row {
       display: grid;
-      grid-template-columns: 150px 1fr;
 
-      gap: 26px;
+      grid-template-columns: 145px 1fr;
 
-      padding: 22px 0;
+      gap: 25px;
+
+      padding: 20px 0;
 
       border-bottom: 1px solid var(--border);
     }
@@ -385,111 +462,168 @@
       padding-top: 3px;
 
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.8rem;
+
+      font-size: 0.78rem;
 
       color: var(--muted);
     }
 
-    .experience p {
-      margin-bottom: 5px;
-      font-size: 0.96rem;
+    .experience-row p {
+      margin: 3px 0;
+
+      font-size: 0.94rem;
+
+      color: #484c51;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        CONTACT
-       ====================================================== */
+       ===================================================== */
 
-    .contact-panel {
-      padding: 32px 35px;
-
-      background: var(--light);
-
-      border-left: 4px solid var(--navy);
-
-      max-width: 750px;
+    .contact {
+      max-width: 680px;
     }
 
-    .contact-panel p {
-      margin-bottom: 13px;
+    .contact p {
+      margin-bottom: 12px;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        FOOTER
-       ====================================================== */
+       ===================================================== */
 
     footer {
+      margin-top: 45px;
+
+      padding-top: 23px;
+
       border-top: 1px solid var(--border);
 
-      margin-top: 40px;
-      padding-top: 24px;
+      text-align: center;
 
       font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.76rem;
 
-      color: #777;
+      font-size: 0.74rem;
 
-      text-align: center;
+      color: #7b7f84;
     }
 
-    /* ======================================================
+
+    /* =====================================================
        MOBILE
-       ====================================================== */
+       ===================================================== */
 
     @media (max-width: 760px) {
 
       header {
-        padding-top: 42px;
+        padding-top: 38px;
+      }
+
+      .profile-photo {
+        width: 112px;
+        height: 112px;
       }
 
       .name {
-        font-size: 2.35rem;
+        font-size: 2.45rem;
+      }
+
+      .fields {
+        font-size: 0.65rem;
+        line-height: 2;
+      }
+
+      .fields .dot {
+        margin: 0 5px;
       }
 
       nav a {
         min-width: auto;
-        padding: 14px 13px;
-        font-size: 0.88rem;
+
+        padding: 14px 12px;
+
+        font-size: 0.86rem;
       }
 
       main {
-        padding: 42px 22px 65px 22px;
+        padding: 42px 23px 70px;
       }
 
-      .research-grid {
+      .research-list {
         grid-template-columns: 1fr;
+        row-gap: 19px;
       }
 
-      .experience {
+      .experience-row {
         grid-template-columns: 1fr;
-        gap: 4px;
-      }
-
-      .links {
-        margin-bottom: 40px;
+        gap: 3px;
       }
 
     }
 
   </style>
+
 </head>
 
 
 <body>
 
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+
 <header>
 
   <div class="header-inner">
+
+
+    <!--
+      Upload your photo to the same GitHub repository
+      with the filename: profile.webp
+    -->
+
+    <img
+      src="profile.webp"
+      alt="Esma Mutlu"
+      class="profile-photo"
+    >
+
 
     <h1 class="name">
       Esma Mutlu
     </h1>
 
+
     <div class="title">
       PhD Researcher in Scientific Machine Learning
     </div>
 
-    <div class="subtitle">
-      Geometric Deep Learning · Atomistic Modelling · Computational Chemistry
+
+    <div class="fields">
+
+      <span>
+        Geometric Deep Learning
+      </span>
+
+      <span class="dot">
+        ·
+      </span>
+
+      <span>
+        Atomistic Modelling
+      </span>
+
+      <span class="dot">
+        ·
+      </span>
+
+      <span>
+        Computational Chemistry
+      </span>
+
     </div>
 
   </div>
@@ -500,7 +634,7 @@
     <ul>
 
       <li>
-        <a class="active" href="#home">
+        <a class="home" href="#home">
           Home
         </a>
       </li>
@@ -542,31 +676,39 @@
 </header>
 
 
+
+<!-- =========================================================
+     MAIN
+     ========================================================= -->
+
 <main>
 
 
-  <!-- HOME -->
+
+  <!-- =======================================================
+       HOME
+       ======================================================= -->
 
   <section id="home">
 
-    <div class="links">
 
-      <a class="link-button"
-         href="mailto:nesmamutlu@gmail.com">
+    <div class="profile-links">
+
+      <a href="mailto:nesmamutlu@gmail.com">
         Email
       </a>
 
-      <a class="link-button"
-         href="https://github.com/nesmamutlu"
-         target="_blank"
-         rel="noopener noreferrer">
+      <a
+        href="https://github.com/nesmamutlu"
+        target="_blank"
+        rel="noopener noreferrer">
         GitHub
       </a>
 
-      <a class="link-button"
-         href="https://www.linkedin.com/in/nesmamutlu/"
-         target="_blank"
-         rel="noopener noreferrer">
+      <a
+        href="https://www.linkedin.com/in/nesmamutlu/"
+        target="_blank"
+        rel="noopener noreferrer">
         LinkedIn
       </a>
 
@@ -575,37 +717,33 @@
 
     <div class="intro">
 
-      <p class="intro-lead">
+      <p class="lead">
+
         I am a PhD researcher in computational chemistry at
-        <strong>Gebze Technical University</strong>, working at the
-        intersection of atomistic modelling and scientific machine learning.
+        <strong>Gebze Technical University</strong>,
+        working at the intersection of atomistic modelling
+        and scientific machine learning.
+
       </p>
 
 
       <p>
+
         My research focuses on machine-learned interatomic potentials,
         geometric deep learning, and E(3)-equivariant neural networks.
-        I am particularly interested in building models that are
-        data-efficient, physically informed, and reliable beyond the
-        configurations represented in their training data.
+        I am particularly interested in data-efficient and transferable
+        models for reliable molecular simulation and property prediction.
+
       </p>
 
 
       <p>
-        Much of my current work examines the relationship between
-        molecular representation, configuration-space coverage,
-        uncertainty, and model transferability. I develop and evaluate
-        equivariant neural potentials, construct active-learning workflows,
-        and test atomistic models under chemically and configurationally
-        challenging conditions rather than relying solely on conventional
-        train-test metrics.
-      </p>
 
+        My broader aim is to develop computational approaches that
+        combine physical principles with machine learning to improve
+        the accuracy, robustness, and applicability of atomistic models
+        across diverse chemical systems.
 
-      <p>
-        My broader research goal is to contribute to machine-learning
-        methods that can support predictive molecular simulation across
-        increasingly diverse chemical systems.
       </p>
 
     </div>
@@ -614,117 +752,76 @@
 
 
 
-  <!-- RESEARCH -->
+  <!-- =======================================================
+       RESEARCH
+       ======================================================= -->
 
   <section id="research">
+
 
     <div class="section-label">
       Research
     </div>
+
 
     <h2>
       Research interests
     </h2>
 
 
-    <p class="research-intro">
-      I am interested in methodological questions that arise when
-      machine-learning models are used to represent molecular potential
-      energy surfaces and to drive atomistic simulations.
-    </p>
+    <div class="research-list">
 
 
-    <div class="research-grid">
-
-
-      <article class="research-card">
+      <div class="research-item">
 
         <h3>
-          Equivariant neural potentials
+          Equivariant ML Potentials
         </h3>
 
         <p>
-          Development and evaluation of E(3)-equivariant
-          machine-learned interatomic potentials using NequIP
-          and related geometric deep-learning approaches.
+          E(3)-equivariant neural networks for atomistic modelling.
         </p>
 
-      </article>
+      </div>
 
 
-      <article class="research-card">
+      <div class="research-item">
 
         <h3>
-          Generalisation and transferability
+          Generalisation & Transferability
         </h3>
 
         <p>
-          Studying model behaviour across molecular composition,
-          charge states, conformational distortions,
-          nonequilibrium configurations, and molecular simulation regimes.
+          Reliable predictions across chemical and configurational space.
         </p>
 
-      </article>
+      </div>
 
 
-      <article class="research-card">
+      <div class="research-item">
 
         <h3>
-          Data-efficient learning
+          Active Learning
         </h3>
 
         <p>
-          Investigating how configuration selection,
-          chemical diversity, and physically meaningful sampling
-          strategies affect learning efficiency and model reliability.
+          Uncertainty-guided selection of informative configurations.
         </p>
 
-      </article>
+      </div>
 
 
-      <article class="research-card">
+      <div class="research-item">
 
         <h3>
-          Active learning and uncertainty
+          Molecular Simulation
         </h3>
 
         <p>
-          Designing uncertainty-driven workflows to identify
-          informative configurations and iteratively improve
-          atomistic training datasets.
+          ML-driven atomistic simulation and property prediction.
         </p>
 
-      </article>
-
-
-      <article class="research-card">
-
-        <h3>
-          MLIP benchmarking
-        </h3>
-
-        <p>
-          Evaluating custom and pretrained atomistic models,
-          including NequIP, MACE, ANI-2x, AIMNet2, and FeNNix,
-          with emphasis on transferability and simulation stability.
-        </p>
-
-      </article>
-
-
-      <article class="research-card">
-
-        <h3>
-          Molecular simulation
-        </h3>
-
-        <p>
-          Connecting machine-learned potentials with molecular dynamics,
-          structural analysis, thermodynamic observables,
-          and physicochemical property prediction.
-        </p>
-
-      </article>
+      </div>
 
 
     </div>
@@ -733,41 +830,60 @@
 
 
 
-  <!-- PUBLICATIONS -->
+  <!-- =======================================================
+       PUBLICATIONS
+       ======================================================= -->
 
   <section id="publications">
+
 
     <div class="section-label">
       Publications
     </div>
+
 
     <h2>
       Selected publications
     </h2>
 
 
+
     <article class="publication">
 
-      <div class="pub-title">
+      <div class="publication-title">
+
         <strong>
           G-NequIP: Data-Efficient Generalization of Equivariant
           Neural Network Potentials across Diverse Organic Chemical Space
         </strong>
+
       </div>
 
-      <div class="pub-authors">
-        E. Mutlu, A. Sirin, I. Erol, O. Tayfuroglu, A. Kocak
+
+      <div class="authors">
+
+        <strong>E. Mutlu</strong>,
+        A. Sirin,
+        I. Erol,
+        O. Tayfuroglu,
+        A. Kocak
+
       </div>
 
-      <div class="pub-journal">
+
+      <div class="journal">
         ChemRxiv
       </div>
 
-      <a class="pub-link"
-         href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004864/v1"
-         target="_blank"
-         rel="noopener noreferrer">
+
+      <a
+        class="publication-link"
+        href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004864/v1"
+        target="_blank"
+        rel="noopener noreferrer">
+
         View preprint
+
       </a>
 
     </article>
@@ -776,27 +892,42 @@
 
     <article class="publication">
 
-      <div class="pub-title">
+      <div class="publication-title">
+
         <strong>
           Data-Efficient Equivariant NNPs Enable DFT-Accurate
           Simulations and Implicit Solvation Free Energies
         </strong>
+
       </div>
 
-      <div class="pub-authors">
-        E. Mutlu, S. Kankinou, O. Tayfuroglu, A. Kocak
+
+      <div class="authors">
+
+        <strong>E. Mutlu</strong>,
+        S. Kankinou,
+        O. Tayfuroglu,
+        A. Kocak
+
       </div>
 
-      <div class="pub-journal">
-        The Journal of Physical Chemistry B, 2025,
-        129, 49, 12630–12641
+
+      <div class="journal">
+
+        The Journal of Physical Chemistry B,
+        2025, 129, 49, 12630–12641
+
       </div>
 
-      <a class="pub-link"
-         href="https://doi.org/10.1021/acs.jpcb.5c05891"
-         target="_blank"
-         rel="noopener noreferrer">
+
+      <a
+        class="publication-link"
+        href="https://doi.org/10.1021/acs.jpcb.5c05891"
+        target="_blank"
+        rel="noopener noreferrer">
+
         View article
+
       </a>
 
     </article>
@@ -805,26 +936,40 @@
 
     <article class="publication">
 
-      <div class="pub-title">
+      <div class="publication-title">
+
         <strong>
           Electrochromic molecular imprinted polymer sensor
           for detection of selective acetamiprid
         </strong>
+
       </div>
 
-      <div class="pub-authors">
-        E. Mutlu, A. Senocak, E. Demirbas, A. Koca, D. Akyuz
+
+      <div class="authors">
+
+        <strong>E. Mutlu</strong>,
+        A. Senocak,
+        E. Demirbas,
+        A. Koca,
+        D. Akyuz
+
       </div>
 
-      <div class="pub-journal">
+
+      <div class="journal">
         Microchemical Journal
       </div>
 
-      <a class="pub-link"
-         href="https://doi.org/10.1016/j.microc.2023.109626"
-         target="_blank"
-         rel="noopener noreferrer">
+
+      <a
+        class="publication-link"
+        href="https://doi.org/10.1016/j.microc.2023.109626"
+        target="_blank"
+        rel="noopener noreferrer">
+
         View article
+
       </a>
 
     </article>
@@ -833,50 +978,71 @@
 
     <article class="publication">
 
-      <div class="pub-title">
+      <div class="publication-title">
+
         <strong>
-          Selective and sensitive molecularly imprinted polymer-based
-          electrochemical sensor for detection of deltamethrin
+          Selective and sensitive molecularly imprinted
+          polymer-based electrochemical sensor for detection
+          of deltamethrin
         </strong>
+
       </div>
 
-      <div class="pub-authors">
-        E. Mutlu, A. Senocak, E. Demirbas, A. Koca, D. Akyuz
+
+      <div class="authors">
+
+        <strong>E. Mutlu</strong>,
+        A. Senocak,
+        E. Demirbas,
+        A. Koca,
+        D. Akyuz
+
       </div>
 
-      <div class="pub-journal">
+
+      <div class="journal">
         Food Chemistry
       </div>
 
-      <a class="pub-link"
-         href="https://doi.org/10.1016/j.foodchem.2024.141121"
-         target="_blank"
-         rel="noopener noreferrer">
+
+      <a
+        class="publication-link"
+        href="https://doi.org/10.1016/j.foodchem.2024.141121"
+        target="_blank"
+        rel="noopener noreferrer">
+
         View article
+
       </a>
 
     </article>
+
 
   </section>
 
 
 
-  <!-- COMMUNICATING -->
+  <!-- =======================================================
+       COMMUNICATING
+       ======================================================= -->
 
   <section id="communicating">
+
 
     <div class="section-label">
       Communicating
     </div>
+
 
     <h2>
       Selected presentations
     </h2>
 
 
-    <div class="talk">
 
-      <div class="talk-year">
+    <div class="presentation">
+
+      <div class="presentation-year">
         2026
       </div>
 
@@ -887,7 +1053,8 @@
       </h3>
 
       <p>
-        AiMat Summer School, Machine Learning for Molecules,
+        AiMat Summer School:
+        Machine Learning for Molecules,
         Germany — Poster and Flash Oral Talk
       </p>
 
@@ -895,15 +1062,15 @@
 
 
 
-    <div class="talk">
+    <div class="presentation">
 
-      <div class="talk-year">
+      <div class="presentation-year">
         2025
       </div>
 
       <h3>
-        Data Efficient NNP Enables DFT Accurate Solvation Free
-        Energies of Small Organic Compounds
+        Data Efficient NNP Enables DFT Accurate Solvation
+        Free Energies of Small Organic Compounds
       </h3>
 
       <p>
@@ -915,9 +1082,9 @@
 
 
 
-    <div class="talk">
+    <div class="presentation">
 
-      <div class="talk-year">
+      <div class="presentation-year">
         2023
       </div>
 
@@ -927,33 +1094,42 @@
       </h3>
 
       <p>
-        244th ECS Meeting, Sweden — Oral Presentation
+        244th ECS Meeting,
+        Sweden — Oral Presentation
       </p>
 
     </div>
+
 
   </section>
 
 
 
-  <!-- EXPERIENCE -->
+  <!-- =======================================================
+       EXPERIENCE
+       ======================================================= -->
 
   <section id="experience">
+
 
     <div class="section-label">
       Experience
     </div>
 
+
     <h2>
-      Education and research
+      Education & research
     </h2>
 
 
-    <div class="experience">
+
+    <div class="experience-row">
+
 
       <div class="experience-date">
         2024 – Present
       </div>
+
 
       <div>
 
@@ -967,22 +1143,25 @@
         </p>
 
         <p>
-          Research in machine-learned interatomic potentials,
-          scientific machine learning, molecular simulation,
-          and physicochemical property prediction.
+          Machine-learned interatomic potentials,
+          scientific machine learning,
+          and atomistic simulation.
         </p>
 
       </div>
+
 
     </div>
 
 
 
-    <div class="experience">
+    <div class="experience-row">
+
 
       <div class="experience-date">
         2024 – Present
       </div>
+
 
       <div>
 
@@ -995,22 +1174,24 @@
         </p>
 
         <p>
-          Developing computational approaches based on
-          neural network potentials for molecular energetics,
-          free-energy calculations, and related physical properties.
+          Artificial neural network potentials for
+          molecular energetics and physicochemical properties.
         </p>
 
       </div>
+
 
     </div>
 
 
 
-    <div class="experience">
+    <div class="experience-row">
+
 
       <div class="experience-date">
         2021 – 2024
       </div>
+
 
       <div>
 
@@ -1023,61 +1204,47 @@
         </p>
 
         <p>
-          Best Master’s Thesis Award, Gebze Technical University, 2025.
+          Best Master’s Thesis Award,
+          Gebze Technical University, 2025.
         </p>
 
       </div>
 
-    </div>
-
-
-
-    <div class="experience">
-
-      <div class="experience-date">
-        2016 – 2017
-      </div>
-
-      <div>
-
-        <h3>
-          B.Sc. in Molecular Biology and Genetics
-        </h3>
-
-        <p>
-          <strong>Üsküdar University</strong>,
-          Istanbul, Türkiye
-        </p>
-
-      </div>
 
     </div>
+
 
   </section>
 
 
 
-  <!-- CONTACT -->
+  <!-- =======================================================
+       CONTACT
+       ======================================================= -->
 
   <section id="contact">
+
 
     <div class="section-label">
       Contact
     </div>
+
 
     <h2>
       Contact
     </h2>
 
 
-    <div class="contact-panel">
+    <div class="contact">
 
       <p>
-        I am interested in discussions and collaborations around
-        scientific machine learning, geometric deep learning,
+        I am interested in discussions and collaborations
+        related to scientific machine learning,
+        geometric deep learning,
         machine-learned interatomic potentials,
         and computational molecular modelling.
       </p>
+
 
       <p>
         <strong>Email:</strong>
@@ -1086,23 +1253,28 @@
         </a>
       </p>
 
+
       <p>
         <strong>GitHub:</strong>
-        <a href="https://github.com/nesmamutlu"
-           target="_blank"
-           rel="noopener noreferrer">
+        <a
+          href="https://github.com/nesmamutlu"
+          target="_blank"
+          rel="noopener noreferrer">
           github.com/nesmamutlu
         </a>
       </p>
 
+
       <p>
         <strong>LinkedIn:</strong>
-        <a href="https://www.linkedin.com/in/nesmamutlu/"
-           target="_blank"
-           rel="noopener noreferrer">
+        <a
+          href="https://www.linkedin.com/in/nesmamutlu/"
+          target="_blank"
+          rel="noopener noreferrer">
           linkedin.com/in/nesmamutlu
         </a>
       </p>
+
 
     </div>
 
@@ -1114,7 +1286,10 @@
     © 2026 Esma Mutlu
   </footer>
 
+
 </main>
 
+
 </body>
+
 </html>
