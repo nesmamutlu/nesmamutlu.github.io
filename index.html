@@ -14,34 +14,15 @@
 
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <meta
-    http-equiv="Content-Security-Policy"
-    content="
-      default-src 'self';
-      img-src 'self';
-      style-src 'self' 'unsafe-inline';
-      script-src 'self' 'unsafe-inline';
-      connect-src 'none';
-      object-src 'none';
-      base-uri 'none';
-      form-action 'none';
-    "
-  >
-
   <style>
-
     :root {
       --navy: #203149;
       --navy-dark: #19283d;
       --navy-light: #263b57;
-
       --blue: #3f6387;
-
       --text: #252525;
       --muted: #666b73;
-
       --border: #e1e4e8;
-
       --white: #ffffff;
     }
 
@@ -55,17 +36,10 @@
 
     body {
       margin: 0;
-
       background: var(--white);
       color: var(--text);
-
-      font-family:
-        Georgia,
-        "Times New Roman",
-        serif;
-
+      font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
-
       -webkit-user-select: none;
       user-select: none;
     }
@@ -85,10 +59,7 @@
       text-decoration: underline;
     }
 
-
-    /* =====================================================
-       HEADER
-       ===================================================== */
+    /* HEADER */
 
     header {
       background:
@@ -100,9 +71,7 @@
         );
 
       color: white;
-
       text-align: center;
-
       padding: 46px 20px 0;
     }
 
@@ -110,11 +79,6 @@
       max-width: 1080px;
       margin: 0 auto;
     }
-
-
-    /* =====================================================
-       PROFILE PHOTO
-       ===================================================== */
 
     .profile-photo {
       width: 134px;
@@ -125,25 +89,15 @@
 
       display: block;
 
-      margin:
-        0 auto
-        18px;
+      margin: 0 auto 18px;
 
       border-radius: 50%;
 
-      border:
-        4px solid
-        rgba(255,255,255,0.94);
+      border: 4px solid rgba(255,255,255,0.94);
 
       box-shadow:
-        0 6px 22px
-        rgba(0,0,0,0.16);
+        0 6px 22px rgba(0,0,0,0.16);
     }
-
-
-    /* =====================================================
-       IDENTITY
-       ===================================================== */
 
     .name {
       margin: 0;
@@ -159,9 +113,7 @@
     .academic-title {
       max-width: 760px;
 
-      margin:
-        10px auto
-        0;
+      margin: 10px auto 0;
 
       font-size: 1.04rem;
       line-height: 1.55;
@@ -172,14 +124,9 @@
     }
 
     .fields {
-      margin:
-        22px 0
-        35px;
+      margin: 22px 0 35px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.74rem;
       font-weight: 500;
@@ -197,17 +144,11 @@
 
     .fields .dot {
       display: inline-block;
-
-      margin:
-        0 10px;
-
+      margin: 0 10px;
       color: #8196ad;
     }
 
-
-    /* =====================================================
-       NAVIGATION
-       ===================================================== */
+    /* NAV */
 
     nav {
       max-width: 1080px;
@@ -234,9 +175,7 @@
 
       min-width: 145px;
 
-      padding:
-        17px
-        22px;
+      padding: 17px 22px;
 
       color: white;
 
@@ -248,9 +187,7 @@
     }
 
     nav a:hover {
-      background:
-        rgba(255,255,255,0.07);
-
+      background: rgba(255,255,255,0.07);
       text-decoration: none;
     }
 
@@ -259,19 +196,12 @@
       color: var(--navy);
     }
 
-
-    /* =====================================================
-       MAIN
-       ===================================================== */
+    /* MAIN */
 
     main {
       max-width: 1000px;
-
       margin: 0 auto;
-
-      padding:
-        54px 42px
-        90px;
+      padding: 54px 42px 90px;
     }
 
     section {
@@ -279,10 +209,7 @@
       margin-bottom: 72px;
     }
 
-
-    /* =====================================================
-       PROFILE LINKS
-       ===================================================== */
+    /* LINKS */
 
     .profile-links {
       display: flex;
@@ -293,11 +220,7 @@
 
       margin-bottom: 48px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-
+      font-family: Arial, Helvetica, sans-serif;
       font-size: 0.87rem;
     }
 
@@ -306,22 +229,15 @@
 
       padding-bottom: 2px;
 
-      border-bottom:
-        1px solid
-        #bac4cf;
+      border-bottom: 1px solid #bac4cf;
     }
 
     .profile-links a:hover {
-      border-bottom-color:
-        var(--navy);
-
+      border-bottom-color: var(--navy);
       text-decoration: none;
     }
 
-
-    /* =====================================================
-       INTRO
-       ===================================================== */
+    /* INTRO */
 
     .intro {
       max-width: 875px;
@@ -329,10 +245,7 @@
     }
 
     .intro p {
-      margin:
-        0 0
-        19px;
-
+      margin: 0 0 19px;
       font-size: 1.06rem;
     }
 
@@ -341,34 +254,24 @@
       line-height: 1.65;
     }
 
-
-    /* =====================================================
-       HEADINGS
-       ===================================================== */
+    /* SECTION HEADINGS */
 
     .section-label {
       margin-bottom: 7px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.69rem;
-
       font-weight: 600;
 
       letter-spacing: 0.15em;
-
       text-transform: uppercase;
 
       color: var(--blue);
     }
 
     h2 {
-      margin:
-        0 0
-        24px;
+      margin: 0 0 24px;
 
       color: var(--navy);
 
@@ -377,9 +280,7 @@
     }
 
     h3 {
-      margin:
-        0 0
-        4px;
+      margin: 0 0 4px;
 
       color: var(--navy);
 
@@ -387,55 +288,23 @@
       line-height: 1.5;
     }
 
+    /* RESEARCH */
 
-    /* =====================================================
-       RESEARCH
-       ===================================================== */
-
-    .research-list {
-      display: grid;
-
-      grid-template-columns:
-        repeat(
-          2,
-          minmax(0, 1fr)
-        );
-
-      column-gap: 60px;
-      row-gap: 25px;
+    .research-text {
+      max-width: 850px;
     }
 
-    .research-item {
-      padding-bottom: 18px;
-
-      border-bottom:
-        1px solid
-        var(--border);
+    .research-text p {
+      margin: 0 0 18px;
+      font-size: 1.03rem;
     }
 
-    .research-item p {
-      margin:
-        5px 0
-        0;
-
-      color: var(--muted);
-
-      font-size: 0.92rem;
-      line-height: 1.5;
-    }
-
-
-    /* =====================================================
-       PUBLICATIONS
-       ===================================================== */
+    /* PUBLICATIONS */
 
     .publication {
-      padding:
-        21px 0;
+      padding: 21px 0;
 
-      border-bottom:
-        1px solid
-        var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .publication:first-of-type {
@@ -468,10 +337,7 @@
     }
 
     .publication-link {
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.75rem;
 
@@ -491,73 +357,51 @@
       font-weight: normal;
     }
 
-
-    /* =====================================================
-       TALKS
-       ===================================================== */
+    /* TALKS */
 
     .talk {
-      padding:
-        19px 0;
+      padding: 19px 0;
 
-      border-bottom:
-        1px solid
-        var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .talk-year {
       margin-bottom: 5px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.72rem;
-
       font-weight: 600;
 
       color: var(--blue);
     }
 
     .talk p {
-      margin:
-        4px 0
-        0;
+      margin: 4px 0 0;
 
       color: var(--muted);
 
       font-size: 0.93rem;
     }
 
-
-    /* =====================================================
-       EXPERIENCE
-       ===================================================== */
+    /* EXPERIENCE */
 
     .experience-row {
       display: grid;
 
-      grid-template-columns:
-        145px 1fr;
+      grid-template-columns: 145px 1fr;
 
       gap: 25px;
 
-      padding:
-        20px 0;
+      padding: 20px 0;
 
-      border-bottom:
-        1px solid
-        var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .experience-date {
       padding-top: 3px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.78rem;
 
@@ -565,18 +409,14 @@
     }
 
     .experience-row p {
-      margin:
-        3px 0;
+      margin: 3px 0;
 
       font-size: 0.94rem;
 
       color: #484c51;
     }
 
-
-    /* =====================================================
-       AWARDS
-       ===================================================== */
+    /* AWARDS */
 
     .awards {
       margin-top: 50px;
@@ -585,26 +425,19 @@
     .award-row {
       display: grid;
 
-      grid-template-columns:
-        145px 1fr;
+      grid-template-columns: 145px 1fr;
 
       gap: 25px;
 
-      padding:
-        15px 0;
+      padding: 15px 0;
 
-      border-bottom:
-        1px solid
-        var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .award-year {
       padding-top: 3px;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.78rem;
 
@@ -619,10 +452,7 @@
       font-size: 0.92rem;
     }
 
-
-    /* =====================================================
-       CONTACT
-       ===================================================== */
+    /* CONTACT */
 
     .contact {
       max-width: 690px;
@@ -632,49 +462,33 @@
       margin-bottom: 12px;
     }
 
-
-    /* =====================================================
-       FOOTER
-       ===================================================== */
+    /* FOOTER */
 
     footer {
       margin-top: 45px;
 
       padding-top: 23px;
 
-      border-top:
-        1px solid
-        var(--border);
+      border-top: 1px solid var(--border);
 
       text-align: center;
 
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
 
       font-size: 0.74rem;
 
       color: #7b7f84;
     }
 
-
-    /* =====================================================
-       PRINT DETERRENCE
-       ===================================================== */
+    /* PRINT */
 
     @media print {
-
       body {
         display: none !important;
       }
-
     }
 
-
-    /* =====================================================
-       MOBILE
-       ===================================================== */
+    /* MOBILE */
 
     @media (max-width: 760px) {
 
@@ -693,7 +507,6 @@
 
       .academic-title {
         max-width: 440px;
-
         font-size: 0.96rem;
       }
 
@@ -708,28 +521,17 @@
       }
 
       .fields .dot {
-        margin:
-          0 5px;
+        margin: 0 5px;
       }
 
       nav a {
         min-width: auto;
-
-        padding:
-          14px 12px;
-
+        padding: 14px 12px;
         font-size: 0.85rem;
       }
 
       main {
-        padding:
-          42px 23px
-          70px;
-      }
-
-      .research-list {
-        grid-template-columns: 1fr;
-        row-gap: 19px;
+        padding: 42px 23px 70px;
       }
 
       .experience-row,
@@ -741,16 +543,10 @@
     }
 
   </style>
-
 </head>
 
 
 <body>
-
-
-<!-- =========================================================
-     HEADER
-     ========================================================= -->
 
 <header>
 
@@ -804,9 +600,7 @@
     <ul>
 
       <li>
-        <a
-          class="home"
-          href="#home">
+        <a class="home" href="#home">
           Home
         </a>
       </li>
@@ -848,20 +642,12 @@
 </header>
 
 
-
-<!-- =========================================================
-     MAIN
-     ========================================================= -->
-
 <main>
 
 
-<!-- =========================================================
-     HOME
-     ========================================================= -->
+<!-- HOME -->
 
 <section id="home">
-
 
   <div class="profile-links">
 
@@ -913,10 +699,7 @@
 </section>
 
 
-
-<!-- =========================================================
-     RESEARCH
-     ========================================================= -->
+<!-- RESEARCH -->
 
 <section id="research">
 
@@ -925,87 +708,42 @@
   </div>
 
   <h2>
-    Research interests
+    Research
   </h2>
 
+  <div class="research-text">
 
-  <div class="research-list">
+    <p>
+      My work focuses on machine-learned interatomic potentials
+      and geometric deep learning for atomistic modelling.
+      I am particularly interested in equivariant neural networks,
+      transferability across chemical space, data-efficient learning,
+      and reliable molecular simulation.
+    </p>
 
-
-    <div class="research-item">
-
-      <h3>
-        Equivariant Interatomic Potentials
-      </h3>
-
-      <p>
-        E(3)-equivariant models for atomistic systems.
-      </p>
-
-    </div>
-
-
-    <div class="research-item">
-
-      <h3>
-        Transferability & Generalisation
-      </h3>
-
-      <p>
-        Robustness across chemical and configurational space.
-      </p>
-
-    </div>
-
-
-    <div class="research-item">
-
-      <h3>
-        Uncertainty & Active Learning
-      </h3>
-
-      <p>
-        Data-efficient configuration selection.
-      </p>
-
-    </div>
-
-
-    <div class="research-item">
-
-      <h3>
-        Atomistic Simulation
-      </h3>
-
-      <p>
-        ML-driven molecular dynamics and property prediction.
-      </p>
-
-    </div>
-
+    <p>
+      More broadly, I am interested in how physically informed
+      machine-learning models can generalise beyond their training
+      distributions while remaining useful for realistic atomistic
+      simulations.
+    </p>
 
   </div>
 
 </section>
 
 
-
-<!-- =========================================================
-     PUBLICATIONS
-     ========================================================= -->
+<!-- PUBLICATIONS -->
 
 <section id="publications">
-
 
   <div class="section-label">
     Publications
   </div>
 
-
   <h2>
     Selected publications
   </h2>
-
 
 
   <article class="publication">
@@ -1020,7 +758,6 @@
 
     </div>
 
-
     <div class="authors">
 
       <strong>E. Mutlu</strong>,
@@ -1031,24 +768,19 @@
 
     </div>
 
-
     <div class="journal">
       ChemRxiv
     </div>
-
 
     <a
       class="publication-link"
       href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004864/v1"
       target="_blank"
       rel="noopener noreferrer">
-
       View preprint
-
     </a>
 
   </article>
-
 
 
   <article class="publication">
@@ -1062,7 +794,6 @@
 
     </div>
 
-
     <div class="authors">
 
       <strong>E. Mutlu</strong>,
@@ -1072,7 +803,6 @@
 
     </div>
 
-
     <div class="journal">
 
       The Journal of Physical Chemistry B,
@@ -1080,25 +810,20 @@
 
     </div>
 
-
     <a
       class="publication-link"
       href="https://doi.org/10.1021/acs.jpcb.5c05891"
       target="_blank"
       rel="noopener noreferrer">
-
       View article
-
     </a>
 
   </article>
 
 
-
   <h3 class="subheading">
     Earlier publications
   </h3>
-
 
 
   <article class="publication">
@@ -1110,7 +835,6 @@
 
     </div>
 
-
     <div class="authors">
 
       <strong>E. Mutlu</strong>,
@@ -1121,24 +845,19 @@
 
     </div>
 
-
     <div class="journal">
       Microchemical Journal
     </div>
-
 
     <a
       class="publication-link"
       href="https://doi.org/10.1016/j.microc.2023.109626"
       target="_blank"
       rel="noopener noreferrer">
-
       View article
-
     </a>
 
   </article>
-
 
 
   <article class="publication">
@@ -1151,7 +870,6 @@
 
     </div>
 
-
     <div class="authors">
 
       <strong>E. Mutlu</strong>,
@@ -1162,45 +880,34 @@
 
     </div>
 
-
     <div class="journal">
       Food Chemistry
     </div>
-
 
     <a
       class="publication-link"
       href="https://doi.org/10.1016/j.foodchem.2024.141121"
       target="_blank"
       rel="noopener noreferrer">
-
       View article
-
     </a>
 
   </article>
 
-
 </section>
 
 
-
-<!-- =========================================================
-     TALKS
-     ========================================================= -->
+<!-- TALKS -->
 
 <section id="talks">
-
 
   <div class="section-label">
     Talks
   </div>
 
-
   <h2>
     Selected Talks & Presentations
   </h2>
-
 
 
   <div class="talk">
@@ -1209,28 +916,19 @@
       2026
     </div>
 
-
     <h3>
-
       Construction of Generalizable and Data-Efficient
       NequIP Potentials for Accurate Potential Energy Surfaces
       Across Diverse Chemical Spaces
-
     </h3>
 
-
     <p>
-
       AiMat Summer School:
       Machine Learning for Molecules,
-      Germany
-
-      · Poster and Flash Oral Talk
-
+      Germany · Poster and Flash Oral Talk
     </p>
 
   </div>
-
 
 
   <div class="talk">
@@ -1239,26 +937,17 @@
       2025
     </div>
 
-
     <h3>
-
       Data Efficient NNP Enables DFT Accurate Solvation
       Free Energies of Small Organic Compounds
-
     </h3>
 
-
     <p>
-
       8th RSC-BMCS/RSC-CICAG AI in Chemistry,
-      United Kingdom
-
-      · Poster and Flash Oral Talk
-
+      United Kingdom · Poster and Flash Oral Talk
     </p>
 
   </div>
-
 
 
   <div class="talk">
@@ -1267,56 +956,39 @@
       2023
     </div>
 
-
     <h3>
-
       Sensitive Recognition of Acetamiprid with a Unique
       Electrochromic Molecular Imprinted Polymer Sensor
-
     </h3>
 
-
     <p>
-
       244th ECS Meeting,
-      Sweden
-
-      · Oral Presentation
-
+      Sweden · Oral Presentation
     </p>
 
   </div>
 
-
 </section>
 
 
-
-<!-- =========================================================
-     EXPERIENCE
-     ========================================================= -->
+<!-- EXPERIENCE -->
 
 <section id="experience">
-
 
   <div class="section-label">
     Experience
   </div>
-
 
   <h2>
     Education & Research
   </h2>
 
 
-
   <div class="experience-row">
-
 
     <div class="experience-date">
       2024 – Present
     </div>
-
 
     <div>
 
@@ -1337,18 +1009,14 @@
 
     </div>
 
-
   </div>
-
 
 
   <div class="experience-row">
 
-
     <div class="experience-date">
       2024 – Present
     </div>
-
 
     <div>
 
@@ -1368,18 +1036,14 @@
 
     </div>
 
-
   </div>
-
 
 
   <div class="experience-row">
 
-
     <div class="experience-date">
       2021 – 2024
     </div>
-
 
     <div>
 
@@ -1393,25 +1057,18 @@
 
     </div>
 
-
   </div>
 
 
-
-  <!-- AWARDS -->
-
   <div class="awards">
-
 
     <div class="section-label">
       Recognition
     </div>
 
-
     <h2>
       Honors & Awards
     </h2>
-
 
 
     <div class="award-row">
@@ -1435,7 +1092,6 @@
     </div>
 
 
-
     <div class="award-row">
 
       <div class="award-year">
@@ -1456,102 +1112,70 @@
 
     </div>
 
-
   </div>
-
 
 </section>
 
 
-
-<!-- =========================================================
-     CONTACT
-     ========================================================= -->
+<!-- CONTACT -->
 
 <section id="contact">
-
 
   <div class="section-label">
     Contact
   </div>
 
-
   <h2>
     Contact
   </h2>
 
-
   <div class="contact">
 
-
     <p>
-
       I am interested in discussions and collaborations related
       to geometric deep learning,
       machine-learned interatomic potentials,
       uncertainty-aware learning,
       and atomistic simulation.
-
     </p>
 
-
     <p>
-
       <strong>Email:</strong>
-
       <a href="mailto:nesmamutlu@gmail.com">
         nesmamutlu@gmail.com
       </a>
-
     </p>
 
-
     <p>
-
       <strong>GitHub:</strong>
-
       <a
         href="https://github.com/nesmamutlu"
         target="_blank"
         rel="noopener noreferrer">
-
         github.com/nesmamutlu
-
       </a>
-
     </p>
 
-
     <p>
-
       <strong>LinkedIn:</strong>
-
       <a
         href="https://www.linkedin.com/in/nesmamutlu/"
         target="_blank"
         rel="noopener noreferrer">
-
         linkedin.com/in/nesmamutlu
-
       </a>
-
     </p>
-
 
   </div>
 
-
 </section>
-
 
 
 <footer>
   © 2026 Esma Mutlu
 </footer>
 
-
 </main>
-
 
 
 <script>
@@ -1568,14 +1192,12 @@
     }
   );
 
-
   document.addEventListener(
     "dragstart",
     function(event) {
       event.preventDefault();
     }
   );
-
 
   document.addEventListener(
     "copy",
@@ -1584,14 +1206,12 @@
     }
   );
 
-
   document.addEventListener(
     "cut",
     function(event) {
       event.preventDefault();
     }
   );
-
 
   document.addEventListener(
     "keydown",
@@ -1610,9 +1230,7 @@
           key === "u"
         )
       ) {
-
         event.preventDefault();
-
       }
 
     }
@@ -1620,7 +1238,5 @@
 
 </script>
 
-
 </body>
-
 </html>
