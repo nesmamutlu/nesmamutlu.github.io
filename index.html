@@ -5,10 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Esma Mutlu | Scientific Machine Learning</title>
+  <title>Esma Mutlu | Atomistic Machine Learning</title>
 
   <meta name="description"
-        content="Esma Mutlu is a PhD researcher in scientific machine learning, geometric deep learning, atomistic modelling, and computational chemistry.">
+        content="Esma Mutlu is a PhD researcher working on geometric deep learning, machine-learned interatomic potentials, and atomistic simulation.">
 
   <style>
 
@@ -19,7 +19,6 @@
       --text: #252525;
       --muted: #666b73;
       --border: #e1e4e8;
-      --soft: #f7f8f9;
       --white: #ffffff;
     }
 
@@ -35,7 +34,6 @@
       margin: 0;
       background: var(--white);
       color: var(--text);
-
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
     }
@@ -64,10 +62,8 @@
         );
 
       color: white;
-
       text-align: center;
-
-      padding: 48px 20px 0;
+      padding: 46px 20px 0;
     }
 
     .header-inner {
@@ -81,23 +77,16 @@
        ===================================================== */
 
     .profile-photo {
-      width: 136px;
-      height: 136px;
+      width: 134px;
+      height: 134px;
 
       object-fit: cover;
-
-      /*
-       Controls which part of the original photo
-       stays visible inside the circle.
-       */
       object-position: 53% 34%;
 
       border-radius: 50%;
-
-      border: 4px solid rgba(255,255,255,0.92);
+      border: 4px solid rgba(255,255,255,0.94);
 
       display: block;
-
       margin: 0 auto 18px;
 
       box-shadow:
@@ -111,38 +100,26 @@
 
     .name {
       margin: 0;
-
-      font-size: 3.15rem;
+      font-size: 3.1rem;
       line-height: 1.1;
-
       font-weight: normal;
-
       letter-spacing: -0.025em;
     }
 
     .title {
       margin-top: 8px;
-
       font-size: 1.08rem;
-
       font-style: italic;
-
       color: #e4e9ef;
     }
 
     .fields {
-      margin: 22px 0 36px;
-
+      margin: 22px 0 35px;
       font-family: Arial, Helvetica, sans-serif;
-
-      font-size: 0.76rem;
-
+      font-size: 0.75rem;
       font-weight: 500;
-
       letter-spacing: 0.14em;
-
       text-transform: uppercase;
-
       color: #c6d1de;
     }
 
@@ -152,9 +129,7 @@
 
     .fields .dot {
       display: inline-block;
-
       margin: 0 10px;
-
       color: #8196ad;
     }
 
@@ -170,12 +145,9 @@
 
     nav ul {
       list-style: none;
-
       display: flex;
       justify-content: center;
-
       flex-wrap: wrap;
-
       margin: 0;
       padding: 0;
     }
@@ -186,13 +158,9 @@
 
     nav a {
       display: block;
-
       min-width: 145px;
-
       padding: 17px 22px;
-
       color: white;
-
       font-size: 0.98rem;
 
       transition:
@@ -217,16 +185,13 @@
 
     main {
       max-width: 1000px;
-
       margin: 0 auto;
-
       padding: 54px 42px 90px;
     }
 
     section {
       scroll-margin-top: 30px;
-
-      margin-bottom: 76px;
+      margin-bottom: 72px;
     }
 
 
@@ -237,35 +202,27 @@
     .profile-links {
       display: flex;
       justify-content: center;
-
       flex-wrap: wrap;
-
-      gap: 27px;
-
-      margin-bottom: 50px;
-
+      gap: 26px;
+      margin-bottom: 48px;
       font-family: Arial, Helvetica, sans-serif;
-
-      font-size: 0.88rem;
+      font-size: 0.87rem;
     }
 
     .profile-links a {
       color: var(--navy);
-
       padding-bottom: 2px;
-
       border-bottom: 1px solid #bac4cf;
     }
 
     .profile-links a:hover {
       border-bottom-color: var(--navy);
-
       text-decoration: none;
     }
 
 
     /* =====================================================
-       INTRODUCTION
+       INTRO
        ===================================================== */
 
     .intro {
@@ -274,14 +231,12 @@
     }
 
     .intro p {
-      margin: 0 0 20px;
-
-      font-size: 1.08rem;
+      margin: 0 0 19px;
+      font-size: 1.06rem;
     }
 
     .intro .lead {
-      font-size: 1.22rem;
-
+      font-size: 1.21rem;
       line-height: 1.65;
     }
 
@@ -294,35 +249,26 @@
       margin-bottom: 7px;
 
       font-family: Arial, Helvetica, sans-serif;
-
       font-size: 0.7rem;
-
       font-weight: 600;
 
       letter-spacing: 0.15em;
-
       text-transform: uppercase;
 
       color: var(--blue);
     }
 
     h2 {
-      margin: 0 0 25px;
-
+      margin: 0 0 24px;
       color: var(--navy);
-
-      font-size: 1.95rem;
-
+      font-size: 1.92rem;
       font-weight: normal;
     }
 
     h3 {
       margin: 0 0 4px;
-
       color: var(--navy);
-
       font-size: 1.06rem;
-
       line-height: 1.5;
     }
 
@@ -331,32 +277,31 @@
        RESEARCH
        ===================================================== */
 
+    .research-intro {
+      max-width: 830px;
+      margin-bottom: 27px;
+      font-size: 1.02rem;
+    }
+
     .research-list {
       display: grid;
-
       grid-template-columns:
         repeat(2, minmax(0, 1fr));
 
       column-gap: 60px;
       row-gap: 25px;
-
-      margin-top: 30px;
     }
 
     .research-item {
       padding-bottom: 18px;
-
       border-bottom: 1px solid var(--border);
     }
 
     .research-item p {
       margin: 5px 0 0;
-
       color: var(--muted);
-
-      font-size: 0.93rem;
-
-      line-height: 1.55;
+      font-size: 0.92rem;
+      line-height: 1.5;
     }
 
 
@@ -366,7 +311,6 @@
 
     .publication {
       padding: 21px 0;
-
       border-bottom: 1px solid var(--border);
     }
 
@@ -376,37 +320,27 @@
 
     .publication-title {
       color: var(--navy);
-
       font-size: 1.05rem;
-
       line-height: 1.55;
-
       margin-bottom: 5px;
     }
 
     .authors {
       margin-bottom: 2px;
-
       color: #42464b;
-
       font-size: 0.92rem;
     }
 
     .journal {
       margin-bottom: 5px;
-
       color: var(--muted);
-
       font-size: 0.9rem;
     }
 
     .publication-link {
       font-family: Arial, Helvetica, sans-serif;
-
       font-size: 0.75rem;
-
       letter-spacing: 0.04em;
-
       text-transform: uppercase;
     }
 
@@ -417,27 +351,20 @@
 
     .presentation {
       padding: 18px 0;
-
       border-bottom: 1px solid var(--border);
     }
 
     .presentation-year {
       margin-bottom: 5px;
-
       font-family: Arial, Helvetica, sans-serif;
-
       font-size: 0.72rem;
-
       font-weight: 600;
-
       color: var(--blue);
     }
 
     .presentation p {
       margin: 4px 0 0;
-
       color: var(--muted);
-
       font-size: 0.93rem;
     }
 
@@ -448,31 +375,22 @@
 
     .experience-row {
       display: grid;
-
       grid-template-columns: 145px 1fr;
-
       gap: 25px;
-
       padding: 20px 0;
-
       border-bottom: 1px solid var(--border);
     }
 
     .experience-date {
       padding-top: 3px;
-
       font-family: Arial, Helvetica, sans-serif;
-
       font-size: 0.78rem;
-
       color: var(--muted);
     }
 
     .experience-row p {
       margin: 3px 0;
-
       font-size: 0.94rem;
-
       color: #484c51;
     }
 
@@ -482,7 +400,7 @@
        ===================================================== */
 
     .contact {
-      max-width: 680px;
+      max-width: 690px;
     }
 
     .contact p {
@@ -496,17 +414,11 @@
 
     footer {
       margin-top: 45px;
-
       padding-top: 23px;
-
       border-top: 1px solid var(--border);
-
       text-align: center;
-
       font-family: Arial, Helvetica, sans-serif;
-
       font-size: 0.74rem;
-
       color: #7b7f84;
     }
 
@@ -541,9 +453,7 @@
 
       nav a {
         min-width: auto;
-
         padding: 14px 12px;
-
         font-size: 0.86rem;
       }
 
@@ -579,28 +489,19 @@
 
   <div class="header-inner">
 
-
-    <!--
-      Upload your photo to the same GitHub repository
-      with the filename: profile.webp
-    -->
-
     <img
       src="profile.webp"
       alt="Esma Mutlu"
       class="profile-photo"
     >
 
-
     <h1 class="name">
       Esma Mutlu
     </h1>
 
-
     <div class="title">
       PhD Researcher in Scientific Machine Learning
     </div>
-
 
     <div class="fields">
 
@@ -613,7 +514,7 @@
       </span>
 
       <span>
-        Atomistic Modelling
+        Machine-Learned Interatomic Potentials
       </span>
 
       <span class="dot">
@@ -621,7 +522,7 @@
       </span>
 
       <span>
-        Computational Chemistry
+        Atomistic Simulation
       </span>
 
     </div>
@@ -691,7 +592,6 @@
 
   <section id="home">
 
-
     <div class="profile-links">
 
       <a href="mailto:nesmamutlu@gmail.com">
@@ -721,8 +621,7 @@
 
         I am a PhD researcher in computational chemistry at
         <strong>Gebze Technical University</strong>,
-        working at the intersection of atomistic modelling
-        and scientific machine learning.
+        developing machine-learning methods for atomistic modelling.
 
       </p>
 
@@ -731,18 +630,28 @@
 
         My research focuses on machine-learned interatomic potentials,
         geometric deep learning, and E(3)-equivariant neural networks.
-        I am particularly interested in data-efficient and transferable
-        models for reliable molecular simulation and property prediction.
+        I am particularly interested in data-efficient learning,
+        transferability, uncertainty-aware modelling,
+        and reliable molecular simulation.
 
       </p>
 
 
       <p>
 
-        My broader aim is to develop computational approaches that
-        combine physical principles with machine learning to improve
-        the accuracy, robustness, and applicability of atomistic models
-        across diverse chemical systems.
+        My work combines quantum-chemical data,
+        physically informed machine-learning models,
+        and atomistic simulation to study how neural potentials
+        behave across diverse molecular systems and configurations.
+
+      </p>
+
+
+      <p>
+
+        I am especially interested in methodological approaches
+        that improve the robustness and generalisation of atomistic
+        machine-learning models beyond conventional training distributions.
 
       </p>
 
@@ -758,7 +667,6 @@
 
   <section id="research">
 
-
     <div class="section-label">
       Research
     </div>
@@ -769,13 +677,22 @@
     </h2>
 
 
+    <p class="research-intro">
+
+      My research is centred on learning accurate and transferable
+      representations of molecular potential energy surfaces
+      for reliable atomistic simulation.
+
+    </p>
+
+
     <div class="research-list">
 
 
       <div class="research-item">
 
         <h3>
-          Equivariant ML Potentials
+          Equivariant Interatomic Potentials
         </h3>
 
         <p>
@@ -788,11 +705,11 @@
       <div class="research-item">
 
         <h3>
-          Generalisation & Transferability
+          Transferability & Generalisation
         </h3>
 
         <p>
-          Reliable predictions across chemical and configurational space.
+          Robust predictions across chemical and configurational space.
         </p>
 
       </div>
@@ -801,11 +718,11 @@
       <div class="research-item">
 
         <h3>
-          Active Learning
+          Uncertainty & Active Learning
         </h3>
 
         <p>
-          Uncertainty-guided selection of informative configurations.
+          Data-efficient sampling of informative molecular configurations.
         </p>
 
       </div>
@@ -814,11 +731,11 @@
       <div class="research-item">
 
         <h3>
-          Molecular Simulation
+          Atomistic Simulation
         </h3>
 
         <p>
-          ML-driven atomistic simulation and property prediction.
+          ML-driven molecular dynamics and physicochemical modelling.
         </p>
 
       </div>
@@ -1144,7 +1061,7 @@
 
         <p>
           Machine-learned interatomic potentials,
-          scientific machine learning,
+          geometric deep learning,
           and atomistic simulation.
         </p>
 
@@ -1174,8 +1091,9 @@
         </p>
 
         <p>
-          Artificial neural network potentials for
-          molecular energetics and physicochemical properties.
+          Neural network potentials for molecular energetics,
+          free-energy calculations,
+          and physicochemical property prediction.
         </p>
 
       </div>
@@ -1238,11 +1156,13 @@
     <div class="contact">
 
       <p>
+
         I am interested in discussions and collaborations
-        related to scientific machine learning,
-        geometric deep learning,
+        in geometric deep learning,
         machine-learned interatomic potentials,
-        and computational molecular modelling.
+        uncertainty-aware learning,
+        and atomistic simulation.
+
       </p>
 
 
